@@ -18,7 +18,7 @@ export const Classes: React.FC = () => {
         {/* Background Image */}
         <div className="absolute inset-0">
           <img
-            src="/taekwondo/images/classs/classbbg.png"
+            src="/images/classs/classbbg.png"
             alt="Taekwondo Classes Background"
             className="w-full h-full object-cover object-center"
           />

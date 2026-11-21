@@ -78,7 +78,7 @@ export const PROGRAMS: Program[] = [
       "Fun, high-energy games with structured etiquette"
     ],
     scheduleSnippet: "Mon, Wed, Fri: 4:15 PM – 5:00 PM",
-    image: "/taekwondo/images/homes/kid.png",
+    image: "/images/homes/kid.png",
     badgeColor: "bg-amber-100 text-amber-800 border-amber-300",
   },
   {
@@ -94,7 +94,7 @@ export const PROGRAMS: Program[] = [
       "Character development and academic discipline"
     ],
     scheduleSnippet: "Mon – Fri: 5:15 PM – 6:15 PM | Sat: 10:00 AM",
-    image: "/taekwondo/images/homes/3.png",
+    image: "/images/homes/3.png",
     badgeColor: "bg-blue-100 text-blue-800 border-blue-300",
   },
   {
@@ -110,7 +110,7 @@ export const PROGRAMS: Program[] = [
       "Traditional Poomsae forms and belt advancement"
     ],
     scheduleSnippet: "Mon, Wed, Thu: 6:30 PM – 7:45 PM | Sat: 11:15 AM",
-    image: "/taekwondo/images/homes/4.png",
+    image: "/images/homes/4.png",
     badgeColor: "bg-red-100 text-red-800 border-red-300",
   },
   {
@@ -126,7 +126,7 @@ export const PROGRAMS: Program[] = [
       "Junior leadership & assistant instructor pathway"
     ],
     scheduleSnippet: "Tue & Thu: 7:45 PM – 9:00 PM | Sat: 1:00 PM",
-    image: "/taekwondo/images/homes/7.png",
+    image: "/images/homes/7.png",
     badgeColor: "bg-neutral-900 text-neutral-100 border-neutral-700",
   },
 ];
@@ -189,7 +189,7 @@ export const COACHES: Coach[] = [
       "Specialized in Poomsae & Freestyle Taekwondo",
       "Demonstration & Advanced Skills Training"
     ],
-    image: "/taekwondo/images/coach/head-coach.svg",
+    image: "/images/coach/head-coach.svg",
   },
 ];
 
@@ -207,56 +207,56 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "High Flying Roundhouse Drill",
     category: "Training",
     description: "Students practicing explosive jump kicks with target pads under instructor guidance.",
-    image: "/taekwondo/images/gallery/highfly.png",
+    image: "/images/gallery/highfly.png",
   },
   {
     id: 2,
     title: "Olympic Sparring Session",
     category: "Sparring",
     description: "Protective gear sparring session focusing on tactical footwork and scoring combinations.",
-    image: "/taekwondo/images/gallery/gallery-2.svg",
+    image: "/images/gallery/gallery-2.svg",
   },
   {
     id: 3,
     title: "Black Belt Dan Promotion Ceremony",
     category: "Graduation",
     description: "Celebration of dedicated students who achieved their official Kukkiwon 1st Dan Black Belts.",
-    image: "/taekwondo/images/gallery/gallery-3.svg",
+    image: "/images/gallery/gallery-3.svg",
   },
   {
     id: 4,
     title: "Little Tigers Graduation Day",
     category: "Kids",
     description: "Our youngest martial artists proudly demonstrating their focus, balance, and new belts.",
-    image: "/taekwondo/images/gallery/gallery-4.svg",
+    image: "/images/gallery/gallery-4.svg",
   },
   {
     id: 5,
     title: "State Championship Medal Ceremony",
     category: "Tournaments",
     description: "High Skill Academy team members taking the podium at the regional open tournament.",
-    image: "/taekwondo/images/gallery/gallery-5.svg",
+    image: "/images/gallery/gallery-5.svg",
   },
   {
     id: 6,
     title: "Traditional Poomsae Demonstration",
     category: "Training",
     description: "Precision, balance, and breath control demonstrated during synchronized form practice.",
-    image: "/taekwondo/images/gallery/gallery-6.svg",
+    image: "/images/gallery/gallery-6.svg",
   },
   {
     id: 7,
     title: "Full Team Sparring Clinic",
     category: "Sparring",
     description: "Visiting master guest seminar covering high-level electronic chest protector scoring.",
-    image: "/taekwondo/images/gallery/gallery-7.svg",
+    image: "/images/gallery/gallery-7.svg",
   },
   {
     id: 8,
     title: "Junior Belt Promotion Test",
     category: "Graduation",
     description: "Demonstrating board breaking, self-defense escapes, and oral Taekwondo history.",
-    image: "/taekwondo/images/gallery/gallery-8.svg",
+    image: "/images/gallery/gallery-8.svg",
   },
 ];
 
@@ -276,7 +276,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Championship",
     description: "High Skill Taekwondo Academy students secured top honours across junior sparring and poomsae categories at the regional championship.",
     badge: "12 Gold • 8 Silver • 5 Bronze",
-    image: "/taekwondo/images/achievements/trophy-state.svg",
+    image: "/images/achievements/trophy-state.svg",
   },
   {
     year: "Recent Season",
@@ -284,7 +284,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Recognition",
     description: "Recognized for outstanding youth development, anti-bullying education, and community contribution.",
     badge: "Excellence in Martial Arts",
-    image: "/taekwondo/images/achievements/best-academy-award.svg",
+    image: "/images/achievements/best-academy-award.svg",
   },
   {
     year: "Annual Milestone",
@@ -292,7 +292,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Recognition",
     description: "A proud milestone celebrating over 100 students guided from beginner white belt to official Kukkiwon Black Belt ranks.",
     badge: "100+ Black Belts Produced",
-    image: "/taekwondo/images/achievements/black-belt-graduation.svg",
+    image: "/images/achievements/black-belt-graduation.svg",
   },
   {
     year: "Annual Tournament",
@@ -300,7 +300,7 @@ export const ACHIEVEMENTS: AchievementItem[] = [
     category: "Championship",
     description: "Our demonstration and poomsae squad earned top scores for synchronization, power, and technical execution.",
     badge: "1st Place Demonstration",
-    image: "/taekwondo/images/achievements/national-championship.svg",
+    image: "/images/achievements/national-championship.svg",
   },
 ];
 
@@ -315,7 +315,7 @@ export interface ScheduleDay {
 
 export const WEEKLY_SCHEDULE: ScheduleDay[] = [
   {
-    day: "Monday & Wednesday",
+    day: "Monday & Friday",
     classes: [
       { time: "4:15 PM – 5:00 PM", program: "Little Tigers", ageLevel: "Ages 4–6 (All Belts)" },
       { time: "5:15 PM – 6:15 PM", program: "Junior Champions", ageLevel: "Ages 7–12 (White to Green)" },
@@ -323,32 +323,7 @@ export const WEEKLY_SCHEDULE: ScheduleDay[] = [
       { time: "7:30 PM – 8:45 PM", program: "Teens & Adults", ageLevel: "Ages 13+ (All Levels)" },
     ],
   },
-  {
-    day: "Tuesday & Thursday",
-    classes: [
-      { time: "4:15 PM – 5:00 PM", program: "Little Tigers", ageLevel: "Ages 4–6 (All Belts)" },
-      { time: "5:15 PM – 6:15 PM", program: "Junior Sparring Fundamentals", ageLevel: "Ages 7–12" },
-      { time: "6:15 PM – 7:30 PM", program: "Competition Poomsae Forms", ageLevel: "Intermediate & Advanced" },
-      { time: "7:45 PM – 9:00 PM", program: "Olympic Sparring Team", ageLevel: "Sparring Gear Required" },
-    ],
-  },
-  {
-    day: "Friday",
-    classes: [
-      { time: "4:30 PM – 5:30 PM", program: "Family Taekwondo Class", ageLevel: "Parents & Kids Together" },
-      { time: "5:45 PM – 6:45 PM", program: "Board Breaking & Agility", ageLevel: "All Junior Belts" },
-      { time: "7:00 PM – 8:30 PM", program: "Black Belt Leadership Club", ageLevel: "Dan Holders & Candidates" },
-    ],
-  },
-  {
-    day: "Saturday",
-    classes: [
-      { time: "9:00 AM – 9:45 AM", program: "Little Tigers Weekend", ageLevel: "Ages 4–6" },
-      { time: "10:00 AM – 11:00 AM", program: "Junior All Belts", ageLevel: "Ages 7–12" },
-      { time: "11:15 AM – 12:30 PM", program: "Teens & Adults Weekend", ageLevel: "Ages 13+" },
-      { time: "1:00 PM – 2:30 PM", program: "Belt Grading & Special Seminars", ageLevel: "Scheduled Testing" },
-    ],
-  },
+  
 ];
 
 export interface FAQ {

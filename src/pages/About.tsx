@@ -44,7 +44,7 @@ export const About: React.FC = () => {
         <div className="absolute inset-0 opacity-30">
           <div
             className="w-full h-full bg-cover bg-center" >
-              <img src="/taekwondo/images/about/1.png" alt="Traditional Taekwondo Poomsae" className="w-full h-full object-cover"/>
+              <img src="/images/about/1.png" alt="Traditional Taekwondo Poomsae" className="w-full h-full object-cover"/>
           </div>
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -112,7 +112,7 @@ export const About: React.FC = () => {
 
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-neutral-200">
-                <img src="/taekwondo/images/homes/8.jpeg"
+                <img src="/images/homes/8.jpeg"
                   alt="Traditional Taekwondo Poomsae"
                   className="w-full h-full object-cover"
                 />

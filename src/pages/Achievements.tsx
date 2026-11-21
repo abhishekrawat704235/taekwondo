@@ -33,7 +33,7 @@ export const Achievements: React.FC = () => {
       <section
         className="relative overflow-hidden py-16 lg:py-24 text-white"
         style={{
-          backgroundImage: "url('/taekwondo/images/homes/10.png')",
+          backgroundImage: "url('/images/homes/10.png')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",

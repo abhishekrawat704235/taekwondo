@@ -23,7 +23,7 @@ export const Home: React.FC = () => {
       <section
         className="bg-neutral-900 text-white py-14 border-y-2 border-red-600"
         style={{
-          backgroundImage: "url('/taekwondo/images/homes/front3.png')",
+          backgroundImage: "url('/images/homes/front3.png')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -70,6 +70,14 @@ export const Home: React.FC = () => {
       {/* 3. Featured Training Programs */}
       <section className="py-20 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="absolute inset-0">
+          <img
+            src="/images/home/11.png"
+            alt="Taekwondo Classes Background"
+            className="w-full h-full object-cover object-center"
+          />
+          </div>
+
           <div className="text-center max-w-3xl mx-auto mb-16">
             <div className="inline-flex items-center space-x-2 px-3 py-1 bg-red-100 text-red-700 text-xs font-bold rounded-full uppercase tracking-wider mb-3">
               <Shield className="w-3.5 h-3.5" />
@@ -164,6 +172,7 @@ export const Home: React.FC = () => {
       {/* 4. Why High Skill Academy? */}
       <section className="py-20 bg-white border-t border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">
               <span className="text-red-600 font-bold uppercase tracking-wider text-xs">
@@ -246,7 +255,7 @@ export const Home: React.FC = () => {
             <div className="lg:col-span-6 relative">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-neutral-200">
                 <img
-                  src={`${import.meta.env.BASE_URL}/taekwondo/images/homes/8.png`}
+                  src={`${import.meta.env.BASE_URL}images/homes/8.png`}
                   alt="Taekwondo Academy"
                 />
               </div>
@@ -274,7 +283,7 @@ export const Home: React.FC = () => {
       <section
         className="py-20 bg-neutral-950 text-white"
         style={{
-          backgroundImage: "url('/taekwondo/images/homes/front4.png')",
+          backgroundImage: "url('/images/homes/front4.png')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
